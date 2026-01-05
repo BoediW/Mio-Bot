@@ -1,0 +1,5 @@
+# Salin code dibawah ini ke dalam .env
+
+DISCORD_TOKEN=isi_token_botDC
+CHANNEL_ID=salin_ID_channelDC
+MESSAGE="Masukkan pesan"
