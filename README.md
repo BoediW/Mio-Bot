@@ -1,10 +1,10 @@
-# 🤖 Mugi Bot DC
+# Mio Bot for Discord
 
 [![Node.js Version](https://img.shields.io/badge/Node.js-16+-green.svg)](https://nodejs.org/)
 [![Discord.js Version](https://img.shields.io/badge/Discord.js-14.22.1-blue.svg)](https://discord.js.org/)
 [![License](https://img.shields.io/badge/License-ISC-yellow.svg)](LICENSE)
 
-Bot ini buat ngirim chat, daripada sepi ga ada yang chat :v
+Just Chatting Bot
 
 ## 📋 Table of Contents
 
